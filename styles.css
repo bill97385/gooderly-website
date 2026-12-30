@@ -159,6 +159,22 @@ ul{list-style:none;}
 .category-card p{font-size:15px;color:#333;line-height:1.6;}
 .category-card p:first-of-type{font-weight:600;color:#0B1D51;font-size:17px;}
 
+/* --- Category Intro & Buying Guide --- */
+.category-intro{max-width:800px;margin:0 auto 16px;padding:0 24px;font-size:16px;color:#555;line-height:1.8;}
+.category-guide{max-width:1000px;margin:24px auto 0;padding:24px 24px 64px;}
+.category-guide h2{font-size:22px;color:#0B1D51;margin:32px 0 12px;}
+.category-guide p{font-size:16px;color:#444;line-height:1.8;margin-bottom:14px;}
+.category-guide p a,.category-guide th a{color:#2563EB;}
+.category-guide p a:hover,.category-guide th a:hover{text-decoration:underline;}
+.category-guide .btn{margin-top:12px;}
+.table-wrap{overflow-x:auto;border:1px solid #e5e7eb;border-radius:8px;}
+.table-wrap table{width:100%;border-collapse:collapse;font-size:14px;}
+.table-wrap th,.table-wrap td{padding:12px 14px;text-align:left;white-space:nowrap;border-bottom:1px solid #e5e7eb;}
+.table-wrap thead th{background:#EEF2FF;color:#0B1D51;}
+.table-wrap tbody th{position:sticky;left:0;background:#fff;font-weight:600;}
+.table-wrap tbody tr:last-child>*{border-bottom:none;}
+.category-guide .table-hint{display:none;font-size:13px;color:#666;margin-bottom:8px;}
+
 /* --- Single Product Detail --- */
 .product-detail{
   max-width:1000px;margin:24px auto;padding:0 24px 60px;
@@ -270,6 +286,10 @@ ul{list-style:none;}
   /* Product */
   .product-grid{grid-template-columns:1fr;}
   .category-grid{grid-template-columns:1fr;}
+
+  /* Category guide */
+  .category-guide .table-hint{display:block;}
+  .table-wrap thead th:first-child{position:sticky;left:0;}
 
   /* Product detail */
   .product-detail-img{max-width:100%;}
