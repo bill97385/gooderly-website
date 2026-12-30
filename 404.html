@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>找不到頁面 | 好得力企業社</title>
+	<meta name="robots" content="noindex">
+	<link rel="icon" href="/favicon.ico" sizes="48x48">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="/styles.css">
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-KGYS77PR0M"></script>
+	<script>
+	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+	gtag('config', 'G-KGYS77PR0M');
+	</script>
+</head>
+<body>
+
+<nav class="navbar">
+	<div class="nav-inner">
+		<a href="/" class="nav-logo"><picture><source srcset="/images/logo.webp" type="image/webp"><img src="/images/logo.png" alt="好得力企業社" width="90" height="90"></picture></a>
+		<input type="checkbox" id="menu-toggle" class="menu-toggle">
+		<label for="menu-toggle" class="hamburger">&#9776;</label>
+		<ul class="nav-links">
+			<li><a href="/">關於我們</a></li>
+			<li>
+				<a href="/product">產品介紹</a>
+				<ul>
+					<li><a href="/product/Thermostatic-water-bath">恆溫水槽</a></li>
+					<li><a href="/product/growth-chamber">培養箱</a></li>
+					<li><a href="/product/plant-growth-chamber">植物生長箱</a></li>
+					<li><a href="/product/medicine-cabinet">低溫藥品櫃</a></li>
+					<li><a href="/product/icecream">冰淇淋甜筒罩</a></li>
+					<li><a href="/product/water-tank">活水箱、活水槽</a></li>
+					<li><a href="/product/box">餅杯盒、茶包盒</a></li>
+				</ul>
+			</li>
+			<li><a href="/contact">聯絡我們</a></li>
+		</ul>
+	</div>
+</nav>
+
+<section class="section section--page-top">
+	<div class="container">
+		<h1 class="section-title">找不到這個頁面</h1>
+		<p class="section-subtitle">網址可能已變更或輸入錯誤。您可以瀏覽產品，或來電 <a href="tel:+88633656766">03-3656766</a> 洽詢。</p>
+		<p style="text-align:center"><a href="/product" class="btn btn-primary">瀏覽產品</a></p>
+	</div>
+</section>
+
+<footer class="footer">
+	<div class="footer-inner">
+		<div class="footer-links">
+			<a href="/">首頁</a>
+			<a href="/product">產品介紹</a>
+			<a href="/contact">聯絡我們</a>
+		</div>
+		<div class="footer-info">
+			<span>地址：新北市鶯歌區德昌街57號 ｜ 電話：03-3656766 ｜ 傳真：03-3656049</span>
+			<span>&copy; 2024 好得力企業社. All Rights Reserved.</span>
+		</div>
+	</div>
+</footer>
+
+<script>
+document.querySelectorAll('.nav-links > li').forEach(li => {
+	const sub = li.querySelector('ul');
+	if (sub) {
+		const link = li.querySelector(':scope > a');
+		link.addEventListener('click', function(e) {
+			if (window.innerWidth <= 768) {
+				if (!li.classList.contains('open')) {
+					e.preventDefault();
+					document.querySelectorAll('.nav-links > li.open').forEach(l => l.classList.remove('open'));
+					li.classList.add('open');
+				}
+			}
+		});
+		sub.addEventListener('click', e => e.stopPropagation());
+	}
+});
+document.addEventListener('click', function(e) {
+	if (!e.target.closest('.nav-links')) {
+		document.querySelectorAll('.nav-links > li.open').forEach(l => l.classList.remove('open'));
+	}
+});
+document.querySelectorAll('.nav-links a').forEach(a => {
+	a.addEventListener('click', function() {
+		if (window.innerWidth <= 768 && !this.nextElementSibling) {
+			document.getElementById('menu-toggle').checked = false;
+		}
+	});
+});
+</script>
+</body>
+</html>
